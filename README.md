@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Ray Felipe 👋
 
-<!--
-**rayxfelipe/rayxfelipe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Cloud & AI architect at Microsoft, based in Los Angeles. I help public sector organizations design and build data and AI solutions on Azure.
 
-Here are some ideas to get you started:
+I've worked in enterprise architecture and cloud across Microsoft, Oracle, Pegasystems and Akamai, and I hold an M.S. in Computer Engineering (Data Science) from UC Riverside.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔨 What I'm building
+
+| Project | What it does | Stack |
+|---|---|---|
+| [PDF-ADA-Remediator](https://github.com/rayxfelipe/PDF-ADA-Remediator) | Rule-based PDF accessibility audit and deterministic remediation, runs locally or on Azure Functions | Python, Azure Functions |
+| [Azure-AI-Agent-Evaluation](https://github.com/rayxfelipe/Azure-AI-Agent-Evaluation) | CI template that runs quality and safety evaluations on Azure AI Foundry agents and RAG apps on every pull request, with policy-as-code thresholds | Python, Azure AI Foundry, GitHub Actions |
+
+## 🧠 Interests
+
+- Retrieval-augmented generation (RAG) and AI agents
+- Evaluating and testing AI systems
+- Accessibility and responsible AI for public sector services
+- Data platforms and analytics
+
+## 🛠️ Tech I work with
+
+- **Languages:** Python, SQL
+- **Cloud & AI:** Azure OpenAI, Azure AI Search, Azure AI Foundry, Azure Functions
+- **Data:** Microsoft Fabric, Azure Databricks, Azure Data Factory, Power BI
+
+## 📜 Certifications
+
+GitHub Copilot · Power BI Data Analyst Associate · Azure AI Fundamentals · Azure Data Fundamentals · Azure Fundamentals · Oracle Cloud Infrastructure Architect Associate · Pega Certified Senior System Architect
+
+## 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/rayfelipe)
+
+---
+
+<sub>Projects and views here are my own and do not represent Microsoft.</sub>
