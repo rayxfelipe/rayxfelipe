@@ -18,6 +18,8 @@ I've worked in enterprise architecture and cloud across Microsoft, Oracle, Pegas
 - Accessibility and responsible AI for public sector services
 - Data platforms and analytics
 
+🎸 **Outside of work:** Jazz guitarist. Jazz arrangement projects coming soon.
+
 ## 🛠️ Tech I work with
 
 - **Languages:** Python (pandas, NumPy), SQL, DAX, R, Java, JavaScript (Node.js), HTML, CSS
