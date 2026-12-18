@@ -20,7 +20,7 @@ I've worked in enterprise architecture and cloud across Microsoft, Oracle, Pegas
 
 ## 🛠️ Tech I work with
 
-- **Languages:** Python, SQL
+- **Languages:** Python (pandas, NumPy), SQL, DAX, R, Java, JavaScript (Node.js), HTML, CSS
 - **Cloud & AI:** Azure OpenAI, Azure AI Search, Azure AI Foundry, Azure Functions
 - **Data:** Microsoft Fabric, Azure Databricks, Azure Data Factory, Power BI
 
